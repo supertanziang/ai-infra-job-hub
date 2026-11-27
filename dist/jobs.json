@@ -1,13 +1,66 @@
 {
-  "checkedAt": "2026-10-26T09:03:17+08:00",
-  "summary": "2027 届校招优先；按简历中的推理加速、投机解码、KV Cache、RL Infra、多模态与上海意向人工评估。职位是否仍可申请以打开后的招聘官网为准。",
+  "checkedAt": "2026-11-10T09:01:53+08:00",
+  "summary": "聚焦大模型推理 Infra 实习与 2027 校招，覆盖推理引擎、投机解码、KV Cache、MoE、P/D 分离与 RL rollout。卡片标明核验依据及申请要求，实际开放以官网为准。",
   "jobs": [
+    {
+      "id": "baidu-rl-infra-j101230",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "AI Infra 强化学习工程师 · 基座研发（J101230）",
+      "city": "深圳",
+      "type": "校招",
+      "mode": "direct",
+      "score": 98,
+      "postedAt": "2026-07-21",
+      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/9c20ea8d-db12-4bea-8c69-292391ba31d4",
+      "statusUrl": "https://talent.baidu.com/jobs/list?projectType=3&recruitType=GRADUATE",
+      "tags": [
+        "RL rollout",
+        "Mooncake",
+        "KV Cache",
+        "vLLM / SGLang",
+        "异步训推"
+      ],
+      "reason": "全异步 RL、推理调度、KV Cache 复用及 Mooncake 池化，与长文 rollout 和 P/D 项目直接相关。",
+      "evidence": "已读取公司官网的职位详情与申请要求。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "相关专业本科及以上。veRL / Slime、推理引擎、K8s / Ray 或 Agentic RL 经验优先。届别以申请系统为准。",
+      "verification": "page",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "sensetime-inference-systems-a73373",
+      "company": "商汤科技",
+      "tier": "中厂",
+      "title": "【27届校招】大模型推理系统研究员（A73373）",
+      "city": "上海 / 北京 / 深圳 / 成都",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 98,
+      "postedAt": "",
+      "url": "https://hr-jobs.sensetime.com/edu/position/7659698294603925779/detail",
+      "statusUrl": "https://hr-jobs.sensetime.com/edu",
+      "tags": [
+        "PD分离",
+        "MTP",
+        "RL Infra",
+        "多模态"
+      ],
+      "reason": "推理性能分析、算法系统协同；明确PD分离、MTP、长上下文及RL高频推理优化。",
+      "evidence": "官网搜索索引可读，职位是否接收申请待官网确认。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "本科及以上 · 2027届",
+      "verification": "official-index",
+      "checkedBatch": "2026-11-27"
+    },
     {
       "id": "xhs-inference-22056",
       "company": "小红书",
       "tier": "大厂",
       "title": "大模型推理加速研发工程师",
-      "city": "北京 / 上海 / 杭州",
+      "city": "上海 / 北京 / 杭州",
       "type": "2027 校招",
       "mode": "direct",
       "score": 98,
@@ -21,29 +74,1167 @@
         "投机解码",
         "多模态"
       ],
-      "reason": "职责直接覆盖推理框架、KV Router、PD 分离、Prefix Cache 与投机解码；上海可选。",
-      "evidence": "官网职位页写明 2027 校招及北京、上海、杭州。"
+      "reason": "研发推理框架和 KV Router，覆盖 P/D 与 EPD 分离、Prefix Cache、投机解码和动态调度。",
+      "evidence": "2026-11-27 复核小红书官方索引，岗位标题、职责与任职资格可读；申请状态以官网为准。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "2027 校招。要求熟悉推理框架及核心优化技术，源码贡献或核心模块开发为加分项。",
+      "verification": "official-index",
+      "checkedBatch": "2026-11-27"
     },
     {
-      "id": "pdd-aiinfra-2027",
+      "id": "nvidia-jr2027624",
+      "company": "英伟达",
+      "tier": "中厂",
+      "title": "LLM 强化学习框架实习生（JR2027624）",
+      "city": "上海",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 98,
+      "postedAt": "2026-11-03",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/LLM-Reinforcement-Learning-Framework-Intern---2027_JR2027624",
+      "statusUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/LLM-Reinforcement-Learning-Framework-Intern---2027_JR2027624",
+      "tags": [
+        "RL Infra",
+        "rollout",
+        "NeMo RL",
+        "vLLM"
+      ],
+      "reason": "优化 NeMo RL 的大规模后训练与 rollout 性能。组级长尾、KV 容量准入和训推链路是贴合的项目案例。",
+      "eligibility": "相关专业在读，使用 Python、C++ 或 CUDA。官网正文未写毕业年份或最低实习时长。",
+      "evidence": "英伟达 Workday 官方职位数据，读取到完整 JD，申请状态为可申请。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-aiinfra-intern-j104346",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "AI Infra 研发实习生（J104346）",
+      "city": "北京",
+      "type": "日常实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 98,
+      "postedAt": "2026-09-18",
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/a58cdcc1-2690-4d2d-b41c-51698d1a97f4",
+      "statusUrl": "https://talent.baidu.com/jobs/detail/INTERN/a58cdcc1-2690-4d2d-b41c-51698d1a97f4",
+      "tags": [
+        "推理引擎",
+        "KV Cache",
+        "调度",
+        "CUDA"
+      ],
+      "reason": "百度智能云的推理引擎研发岗，直接做 KV Cache、推理调度和 GPU 算子。",
+      "eligibility": "计算机或人工智能相关专业硕士及以上在读，具备 PyTorch、CUDA 和开源推理引擎基础。",
+      "evidence": "已读取公司官网的职位详情与申请要求。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-spec-decode-intern-j100476",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "Agentic RL / 大模型平台策略推理优化实习生（J100476）",
+      "city": "北京",
+      "type": "日常实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 98,
+      "postedAt": "2026-07-21",
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/52415af4-405a-4f07-8392-d4b63e76df8c",
+      "statusUrl": "https://talent.baidu.com/jobs/detail/INTERN/52415af4-405a-4f07-8392-d4b63e76df8c",
+      "tags": [
+        "投机解码",
+        "DFlash",
+        "MTP",
+        "EAGLE3",
+        "vLLM"
+      ],
+      "reason": "百度千帆的推理课题直接探索 MTP、EAGLE3、DFlash 与推理成本优化，另一课题是长程 Agentic RL。",
+      "eligibility": "官网列为日常实习。投机推理课题要求熟悉 vLLM 或 SGLang 的推理实现，正文未写届别与实习时长。",
+      "evidence": "已读取公司官网的职位详情与申请要求。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "xhs-intern-19774",
+      "company": "小红书",
+      "tier": "大厂",
+      "title": "【Ace顶尖实习生】面向长序列推理的KVCache优化技术研究",
+      "city": "上海 / 北京 / 杭州",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 98,
+      "postedAt": "",
+      "url": "https://job.xiaohongshu.com/campus/intern/position/19774",
+      "statusUrl": "https://job.xiaohongshu.com/campus/intern/position/19774",
+      "tags": [
+        "KV Cache",
+        "长上下文",
+        "分布式推理"
+      ],
+      "reason": "研究长序列推理的KV缓存策略、并行与分布式处理，降低内存开销与推理延迟。",
+      "eligibility": "不限年级，本科及以上在读",
+      "evidence": "小红书官方搜索索引提供岗位职责与工作地，详情页可达，申请状态待确认。",
+      "verification": "official-index",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "xhs-intern-19948",
+      "company": "小红书",
+      "tier": "大厂",
+      "title": "【Ace顶尖实习生】向量检索在大模型场景的应用和KVCache优化研究",
+      "city": "上海 / 北京 / 杭州",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 98,
+      "postedAt": "",
+      "url": "https://job.xiaohongshu.com/campus/intern/position/19948",
+      "statusUrl": "https://job.xiaohongshu.com/campus/intern/position/19948",
+      "tags": [
+        "PD分离",
+        "KV Cache",
+        "高性能网络",
+        "分布式存储"
+      ],
+      "reason": "结合高性能网络、分布式存储、PD分离、并行解码和分层缓存，研究检索与上下文融合以及多级KV缓存。",
+      "eligibility": "不限年级，本科及以上在读。Java 或 C++ 至少熟悉一门，未列最低实习时长。",
+      "evidence": "小红书官方搜索索引提供岗位职责与工作地，详情页可达，申请状态待确认。",
+      "verification": "official-index",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-j101228",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "AI Infra 强化学习工程师（基座研发方向）（J101228）",
+      "city": "北京",
+      "type": "校招",
+      "recruitment": "campus",
+      "mode": "direct",
+      "score": 98,
+      "postedAt": "",
+      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/d604e0b0-feaa-40af-9aae-9bdeeb7d0a2a",
+      "statusUrl": "https://talent.baidu.com/jobs/detail/GRADUATE/d604e0b0-feaa-40af-9aae-9bdeeb7d0a2a",
+      "tags": [
+        "RL Infra",
+        "KV Cache",
+        "vLLM",
+        "SGLang",
+        "Mooncake"
+      ],
+      "reason": "分离式RL框架、异步推理调度、KV复用；对接vLLM/SGLang，以Mooncake构建KV池化与传输。",
+      "eligibility": "本科及以上 · 校招，详情未单列届别",
+      "evidence": "已读取官方招聘职位正文。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-shenzhen-inference-j101222",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "AI infra 推理工程师（基座研发方向）（J101222）",
+      "city": "深圳",
+      "type": "校招",
+      "mode": "direct",
+      "score": 97,
+      "postedAt": "2026-07-21",
+      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/d34cbaff-ddab-41ba-b043-5f8529fec40e",
+      "statusUrl": "https://talent.baidu.com/jobs/list?projectType=3&recruitType=GRADUATE",
+      "tags": [
+        "推理引擎",
+        "KV Cache",
+        "投机解码",
+        "CUDA"
+      ],
+      "reason": "文心推理基建、GPU优化；要求分离部署、Cache池化与传输、推理框架及投机解码经验。",
+      "evidence": "已读取官方招聘职位正文。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "本科及以上 · 校招，详情未单列届别",
+      "verification": "page",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "nvidia-jr2026173",
+      "company": "英伟达",
+      "tier": "中厂",
+      "title": "AI 计算软件开发实习生 · LLM 推理（JR2026173）",
+      "city": "上海 / 北京",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 97,
+      "postedAt": "2026-09-23",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/AI-Computing-Software-Development-Intern--LLM-Inference---2027_JR2026173",
+      "statusUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/AI-Computing-Software-Development-Intern--LLM-Inference---2027_JR2026173",
+      "tags": [
+        "TensorRT-LLM",
+        "推理引擎",
+        "C++",
+        "性能分析"
+      ],
+      "reason": "开发 TensorRT-LLM / TensorRT Edge LLM 推理软件并分析性能，适合展示推理框架改造和端到端评测经验。",
+      "eligibility": "硕士及以上在读，要求 C/C++、调试和性能分析能力。官网正文未写毕业年份或最低实习时长。",
+      "evidence": "英伟达 Workday 官方职位数据，读取到完整 JD，申请状态为可申请。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "bytedance-seed-inference-intern-7569834810790824245",
+      "company": "字节跳动",
+      "tier": "大厂",
+      "title": "大模型推理优化研发实习生 · Seed Model",
+      "city": "上海",
+      "type": "日常实习",
+      "recruitment": "intern",
+      "mode": "portal",
+      "score": 97,
+      "postedAt": "",
+      "url": "https://jobs.bytedance.com/campus/position",
+      "statusUrl": "https://jobs.bytedance.com/campus/position",
+      "tags": [
+        "推理框架",
+        "vLLM",
+        "CUDA",
+        "多模态"
+      ],
+      "reason": "研发和优化大模型推理框架，关注 CUDA、调度、访存和多模态推理。进入校招页面后搜索职位名或 A210970。",
+      "eligibility": "本科及以上在读，日常实习至少 3 个月。具体出勤要求以官网为准。",
+      "evidence": "字节官方索引有 JD （A210970），具体详情未确认，使用官方招聘列表。",
+      "verification": "official-index",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "sensetime-llm-inference-a195053",
+      "company": "商汤科技",
+      "tier": "中厂",
+      "title": "【27届校招】大模型推理优化工程师-大装置（A195053）",
+      "city": "上海 / 北京",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 96,
+      "postedAt": "",
+      "url": "https://hr-jobs.sensetime.com/edu/position/7659680814178847030/detail",
+      "statusUrl": "https://hr-jobs.sensetime.com/edu",
+      "tags": [
+        "分布式推理",
+        "性能优化",
+        "GPU"
+      ],
+      "reason": "开发分布式推理框架，按请求负载优化GPU流程，与算法团队协同提升性能。",
+      "evidence": "官网搜索索引可读，职位是否接收申请待官网确认。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "本科及以上 · 2027届",
+      "verification": "official-index",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-inference-j101235",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "AI Infra 推理工程师 · 基座研发（J101235）",
+      "city": "北京",
+      "type": "校招",
+      "mode": "direct",
+      "score": 96,
+      "postedAt": "2026-07-21",
+      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/7753cdb4-70b0-462b-a634-ee53818c7c9a",
+      "statusUrl": "https://talent.baidu.com/jobs/list?projectType=3&recruitType=GRADUATE",
+      "tags": [
+        "分离部署",
+        "KV Cache",
+        "vLLM / SGLang",
+        "投机解码"
+      ],
+      "reason": "研发推理引擎与高性能计算及通信库，覆盖分离部署、Cache 池化、批调度和投机解码。",
+      "evidence": "已读取公司官网的职位详情与申请要求。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "相关专业本科及以上，要求 CUDA 等 GPU 编程能力。届别以申请系统为准。",
+      "verification": "page",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "minimax-rl-inference-intern-7683006384095807798",
+      "company": "MiniMax",
+      "tier": "大厂",
+      "title": "大模型工程师 · RL 框架与 RL 推理实习",
+      "city": "上海 / 北京",
+      "type": "日常实习",
+      "recruitment": "intern",
+      "mode": "portal",
+      "score": 96,
+      "postedAt": "",
+      "url": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position",
+      "statusUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position",
+      "tags": [
+        "RL Infra",
+        "rollout",
+        "长尾延迟",
+        "推理吞吐"
+      ],
+      "reason": "优化 RL 轨迹生成、推理吞吐和长尾延迟。进入 MiniMax 校园招聘搜索“RL框架”。",
+      "eligibility": "官网索引列为日常实习，学历、毕业日期、出勤要求需核对。",
+      "evidence": "官方招聘索引含职位和工作地点，独立详情未确认，使用官方职位列表。",
+      "verification": "official-index",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "nvidia-jr2026164",
+      "company": "英伟达",
+      "tier": "中厂",
+      "title": "AI 计算软件开发实习生 · TensorRT-LLM 方向（JR2026164）",
+      "city": "上海 / 北京",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 95,
+      "postedAt": "2026-09-23",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/AI-Computing-Software-Development-Intern---2027_JR2026164",
+      "statusUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/AI-Computing-Software-Development-Intern---2027_JR2026164",
+      "tags": [
+        "TensorRT-LLM",
+        "多卡推理",
+        "显存优化",
+        "PyTorch"
+      ],
+      "reason": "优化 TensorRT-LLM 的模型执行、显存与多 GPU 服务。申请时留意具体分配方向。",
+      "eligibility": "相关专业硕博在读。推理方向要求 Python、PyTorch 与 GPU 加速基础，另设编译器和 CUDA 算子方向。",
+      "evidence": "英伟达 Workday 官方职位数据，读取到完整 JD，申请状态为可申请。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "xhs-intern-18199",
+      "company": "小红书",
+      "tier": "大厂",
+      "title": "大模型训推基础架构实习生",
+      "city": "上海 / 北京",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 95,
+      "postedAt": "",
+      "url": "https://job.xiaohongshu.com/campus/intern/theme/position/18199",
+      "statusUrl": "https://job.xiaohongshu.com/campus/intern/theme/position/18199",
+      "tags": [
+        "多模态",
+        "分布式训练",
+        "推理框架",
+        "GPU"
+      ],
+      "reason": "参与语言与多模态超大模型分布式训练、推理框架研发，涉及GPU集群和工程性能优化。",
+      "eligibility": "实习；具体学历、届别和时长待正文确认",
+      "evidence": "小红书官方搜索索引提供岗位职责与工作地，详情页可达，申请状态待确认。",
+      "verification": "official-index",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "agibot-embodied-aiinfra-7667405600271157514",
+      "company": "智元机器人",
+      "tier": "成长公司",
+      "title": "具身大模型AI Infra工程师-具身研究中心（A83406）",
+      "city": "上海",
+      "type": "校招",
+      "mode": "direct",
+      "score": 94,
+      "postedAt": "",
+      "url": "https://agirobot.jobs.feishu.cn/campusrecruitment/position/7667405600271157514/detail",
+      "statusUrl": "https://agirobot.jobs.feishu.cn/campusrecruitment/",
+      "tags": [
+        "MoE",
+        "FSDP",
+        "RL Infra",
+        "推理系统",
+        "多模态"
+      ],
+      "reason": "统一具身模型训练架构；多维并行/MoE、在线RL权重同步与版本治理、高吞吐推理及评测系统。",
+      "evidence": "官网搜索索引可读，职位是否接收申请待官网确认。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "本科及以上 · 官网标校招正式，具体届别未明确",
+      "verification": "official-index",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "nvidia-jr2025701",
+      "company": "英伟达",
+      "tier": "中厂",
+      "title": "深度学习框架通信实习生（JR2025701）",
+      "city": "上海 / 北京 / 深圳",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 94,
+      "postedAt": "2026-09-20",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Software-Engineering-Intern--DLFW-Comms---2027_JR2025701",
+      "statusUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Software-Engineering-Intern--DLFW-Comms---2027_JR2025701",
+      "tags": [
+        "vLLM",
+        "SGLang",
+        "EP",
+        "通信优化",
+        "veRL"
+      ],
+      "reason": "将通信优化接入 vLLM、SGLang、TensorRT-LLM 或 veRL，EP 等并行与大规模训推经验贴合。",
+      "eligibility": "相关专业硕博在读，具备通信、算子开发或 AI 训推背景。",
+      "evidence": "英伟达 Workday 官方职位数据，读取到完整 JD，申请状态为可申请。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-ai-compute-j101236",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "AI 异构计算工程师（J101236）",
+      "city": "北京",
+      "type": "校招",
+      "mode": "direct",
+      "score": 93,
+      "postedAt": "2026-07-21",
+      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/f0c02346-05c2-4742-aa52-2a8d50cf0792",
+      "statusUrl": "https://talent.baidu.com/jobs/list?projectType=3&recruitType=GRADUATE",
+      "tags": [
+        "PD 分离",
+        "KV Cache",
+        "投机解码",
+        "RL Infra"
+      ],
+      "reason": "同时覆盖训练与推理，推理职责明确列出 P/D 分离、KV Cache、投机解码和量化。",
+      "evidence": "已读取公司官网的职位详情与申请要求。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "本科及以上，需 GPU 集群性能分析、CUDA 编程和推理框架经验。届别以申请系统为准。",
+      "verification": "page",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "mthreads-inference-j10995",
+      "company": "摩尔线程",
+      "tier": "中厂",
+      "title": "大模型推理优化工程师（J10995）",
+      "city": "上海 / 北京 / 杭州 / 深圳",
+      "type": "校招",
+      "mode": "direct",
+      "score": 93,
+      "postedAt": "2026-08-10",
+      "url": "https://mthreads.zhiye.com/campus/detail?jobAdId=e9c2216b-79c0-4c33-8687-147ad255e479",
+      "statusUrl": "https://mthreads.zhiye.com/campus/jobs",
+      "tags": [
+        "国产GPU",
+        "KV Cache",
+        "量化",
+        "分布式推理"
+      ],
+      "reason": "自研GPU推理适配；分布式推理、KV缓存、量化和高性能算子。",
+      "evidence": "官网搜索索引可读，职位是否接收申请待官网确认。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "本科及以上 · 官网校园招聘；详情未写毕业年份",
+      "verification": "official-index",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "deepexi-infra-c4",
+      "company": "滴普科技",
+      "tier": "成长公司",
+      "title": "大模型开发工程师（Infra 方向）",
+      "city": "北京",
+      "type": "2027 校招",
+      "recruitment": "campus",
+      "mode": "direct",
+      "score": 93,
+      "postedAt": "",
+      "url": "https://www.deepexi.com/join-us/campus/c4",
+      "statusUrl": "https://www.deepexi.com/join-us/campus/c4",
+      "tags": [
+        "vLLM",
+        "SGLang",
+        "KV Cache",
+        "投机解码",
+        "MoE"
+      ],
+      "reason": "使用 vLLM / SGLang 搭建多机推理，优化批处理、Prefix Cache、投机解码及长上下文服务。",
+      "eligibility": "2027 届本科及以上，计算机、软件工程、人工智能或电子信息等相关专业。",
+      "evidence": "滴普科技官网职位正文显示北京、2027 届和投递入口。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "sensetime-rsi-intern-a237960",
+      "company": "商汤科技",
+      "tier": "中厂",
+      "title": "推理优化 RSI Agent 实习生（A237960）",
+      "city": "北京",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "portal",
+      "score": 93,
+      "postedAt": "",
+      "url": "https://hr-jobs.sensetime.com/edu/",
+      "statusUrl": "https://hr-jobs.sensetime.com/edu/",
+      "tags": [
+        "vLLM",
+        "SGLang",
+        "KV Cache",
+        "GPU 算子"
+      ],
+      "reason": "对 vLLM / SGLang 的批处理、并行、KV Cache、CUDA Graph 做自动调优和负载回放。进入商汤招聘后按职位名搜索。",
+      "eligibility": "相关专业本科及以上在读。有推理系统、算子优化或 Agent 项目实践之一。",
+      "evidence": "商汤官方索引有岗位正文，具体详情未确认，使用官方招聘列表。",
+      "verification": "official-index",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "nvidia-jr2025559",
+      "company": "英伟达",
+      "tier": "中厂",
+      "title": "Cosmos Lab · AI 基础设施与框架实习生（JR2025559）",
+      "city": "北京 / 上海 / 深圳",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 92,
+      "postedAt": "2026-09-18",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/AI-Infrastructure-and-Frameworks-Intern--Cosmos-Lab---2027_JR2025559",
+      "statusUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/AI-Infrastructure-and-Frameworks-Intern--Cosmos-Lab---2027_JR2025559",
+      "tags": [
+        "rollout",
+        "训练框架",
+        "RL Infra",
+        "分布式"
+      ],
+      "reason": "优化世界模型的训推与 rollout 链路，涵盖权重同步、流水线及异步执行。",
+      "eligibility": "相关专业本硕博在读，训练、推理、RL 或机器人集成至少一项有实践。",
+      "evidence": "英伟达 Workday 官方职位数据，读取到完整 JD，申请状态为可申请。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-coding-agent-intern-j101404",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "代码智能体大模型架构实习生（J101404）",
+      "city": "北京",
+      "type": "日常实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 92,
+      "postedAt": "2026-07-21",
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/397771ff-709c-42f5-9fd7-2e4112e0768d",
+      "statusUrl": "https://talent.baidu.com/jobs/detail/INTERN/397771ff-709c-42f5-9fd7-2e4112e0768d",
+      "tags": [
+        "RL rollout",
+        "vLLM / SGLang",
+        "KV Cache",
+        "后训练"
+      ],
+      "reason": "面向 Coding Agent 搭建 vLLM / SGLang 服务，支撑 rollout、教师推理、评测和长上下文性能分析。",
+      "eligibility": "硕士 / 博士在读，每周至少 4 天，连续至少 6 个月。需提前核对到岗时间。",
+      "evidence": "已读取公司官网的职位详情与申请要求。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-j100730",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "AI Infra工程师（J100730）",
+      "city": "北京",
+      "type": "校招",
+      "recruitment": "campus",
+      "mode": "direct",
+      "score": 92,
+      "postedAt": "",
+      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/2f488e53-59b1-4cdf-a85e-47b4036e012e",
+      "statusUrl": "https://talent.baidu.com/jobs/detail/GRADUATE/2f488e53-59b1-4cdf-a85e-47b4036e012e",
+      "tags": [
+        "推理引擎",
+        "量化",
+        "KV Cache",
+        "异构计算"
+      ],
+      "reason": "训练与推理基础设施、推理引擎、量化、KV Cache和GPU/NPU性能优化。",
+      "eligibility": "本科及以上 · 校招，详情未单列届别",
+      "evidence": "已读取官方招聘职位正文。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "tsingmicro-inference-campus-118042",
+      "company": "清微智能",
+      "tier": "中厂",
+      "title": "推理框架开发工程师",
+      "city": "上海 / 北京",
+      "type": "校招",
+      "recruitment": "campus",
+      "mode": "portal",
+      "score": 92,
+      "postedAt": "2026-09-07",
+      "url": "https://tsingmicro.zhiye.com/campus",
+      "statusUrl": "https://tsingmicro.zhiye.com/campus",
+      "tags": [
+        "国产芯片",
+        "vLLM",
+        "SGLang",
+        "PD 分离",
+        "MTP"
+      ],
+      "reason": "适配自研加速卡上的推理框架，任职要求包含 vLLM / SGLang、P/D 分离及 MTP。",
+      "eligibility": "要求硕士或博士，具体毕业届别与是否开放在官网确认。",
+      "evidence": "雇主发布于南开就业网 https://career.nankai.edu.cn/correcruit/content/id/118042.html，公告给出官方校招入口。",
+      "verification": "university-post",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "innostar-inference-campus-1723414",
+      "company": "昕原半导体",
+      "tier": "成长公司",
+      "title": "大模型推理软件工程师（推理框架方向）",
+      "city": "上海",
+      "type": "2027 校招",
+      "recruitment": "campus",
+      "mode": "portal",
+      "score": 92,
+      "postedAt": "",
+      "url": "https://job.hdu.edu.cn/job/view/id/1723414",
+      "statusUrl": "https://job.hdu.edu.cn/job/view/id/1723414",
+      "tags": [
+        "国产芯片",
+        "vLLM",
+        "SGLang",
+        "推理框架"
+      ],
+      "reason": "围绕国产推理芯片适配 vLLM / SGLang，开发运行时并做性能优化。",
+      "eligibility": "上海岗位公告要求硕士。公司 2027 届校招简章另列杭州及北京，投前核对该城市是否开放。",
+      "evidence": "杭州电子科技大学就业网公司岗位公告，2027 校招简章为 https://job.hdu.edu.cn/campus/view/id/10163。",
+      "verification": "university-post",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-aidu-j99967",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "2027AIDU-大模型Infra工程师（J99967）",
+      "city": "北京",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 91,
+      "postedAt": "2026-09-24",
+      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/3fbd2b8c-43a6-4fa6-a71c-784bfe2ec4cd",
+      "statusUrl": "https://talent.baidu.com/jobs/list?projectType=3&recruitType=GRADUATE",
+      "tags": [
+        "分布式系统",
+        "CUDA",
+        "NCCL",
+        "RDMA"
+      ],
+      "reason": "异构加速引擎、算子/通信库/编译系统，训练推理分布式系统与软硬协同降本。",
+      "evidence": "已读取官方招聘职位正文。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "硕士及以上 · 2027 AIDU项目",
+      "verification": "page",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "mthreads-edge-inference-j10989",
+      "company": "摩尔线程",
+      "tier": "中厂",
+      "title": "AI应用推理引擎研发工程师（J10989）",
+      "city": "北京",
+      "type": "校招",
+      "mode": "direct",
+      "score": 91,
+      "postedAt": "2026-08-10",
+      "url": "https://mthreads.zhiye.com/campus/detail?jobAdId=7d16e248-a77d-4f78-b87b-4ff2252c9294",
+      "statusUrl": "https://mthreads.zhiye.com/campus/jobs",
+      "tags": [
+        "投机解码",
+        "推理引擎",
+        "端侧",
+        "CUDA"
+      ],
+      "reason": "端侧推理框架与模型部署，投机解码、Paged Attention、连续批处理、Kernel及性能剖析。",
+      "evidence": "官网搜索索引可读，职位是否接收申请待官网确认。",
+      "sourceCheckedAt": "2026-11-27",
+      "recruitment": "campus",
+      "eligibility": "本科及以上 · 官网校园招聘，欢迎本科及以上在读；具体届别待确认",
+      "verification": "official-index",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "minimax-ai-infra-intern-7695778489962563903",
+      "company": "MiniMax",
+      "tier": "大厂",
+      "title": "AI Infra 实习生",
+      "city": "上海 / 北京",
+      "type": "日常实习",
+      "recruitment": "intern",
+      "mode": "portal",
+      "score": 90,
+      "postedAt": "",
+      "url": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position",
+      "statusUrl": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position",
+      "tags": [
+        "RL Infra",
+        "rollout",
+        "verl",
+        "评测平台"
+      ],
+      "reason": "做后训练平台的 rollout、评测编排和分布式推理。进入 MiniMax 校园招聘搜索职位名。",
+      "eligibility": "计算机或软件工程相关专业在读，具体时长以官网为准。",
+      "evidence": "官方索引有完整 JD 及工作地，独立详情未确认，使用官方职位列表。",
+      "verification": "official-index",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "nvidia-jr2026307",
+      "company": "英伟达",
+      "tier": "中厂",
+      "title": "AI 与深度学习算子库软件实习生（JR2026307）",
+      "city": "上海",
+      "type": "实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 88,
+      "postedAt": "2026-09-30",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Software-Engineer-Intern--AI-and-DL-Kernel-Libraries---2027_JR2026307",
+      "statusUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Software-Engineer-Intern--AI-and-DL-Kernel-Libraries---2027_JR2026307",
+      "tags": [
+        "FlashInfer",
+        "CUDA",
+        "Attention",
+        "vLLM",
+        "SGLang"
+      ],
+      "reason": "做 FlashInfer 等算子库和推理运行时的性能优化，可用开源推理框架经历说明匹配。",
+      "eligibility": "本硕博在读，需要 C/C++、Python 和 CUDA 基础。",
+      "evidence": "英伟达 Workday 官方职位数据，读取到完整 JD，申请状态为可申请。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "baidu-cloudnative-aiinfra-intern-j106487",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "AI Infra（云原生平台）研发实习生（J106487）",
+      "city": "深圳",
+      "type": "日常实习",
+      "recruitment": "intern",
+      "mode": "direct",
+      "score": 88,
+      "postedAt": "2026-10-13",
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/d2f2579e-014a-4d3e-bdb7-66eb90cab622",
+      "statusUrl": "https://talent.baidu.com/jobs/detail/INTERN/d2f2579e-014a-4d3e-bdb7-66eb90cab622",
+      "tags": [
+        "Kubernetes",
+        "GPU 调度",
+        "RDMA",
+        "PD 分离"
+      ],
+      "reason": "侧重推理平台与 GPU、RDMA 资源调度。了解张量并行或 P/D 分离是加分项。",
+      "eligibility": "相关专业本科或硕士在读，要求 Linux、Kubernetes 基础。",
+      "evidence": "已读取公司官网的职位详情与申请要求。",
+      "verification": "page",
+      "sourceCheckedAt": "2026-11-27",
+      "checkedBatch": "2026-11-27"
+    },
+    {
+      "id": "xhs-agent-infra-22062",
+      "company": "小红书",
+      "tier": "大厂",
+      "title": "AI Agent Infra 工程师",
+      "city": "北京 / 上海 / 杭州",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 96,
+      "postedAt": "",
+      "url": "https://job.xiaohongshu.com/campus/position/22062",
+      "statusUrl": "https://job.xiaohongshu.com/campus/position",
+      "tags": [
+        "Agent Infra",
+        "Agent Runtime",
+        "MCP / Sandbox",
+        "Evaluation",
+        "上海"
+      ],
+      "reason": "上海可选，面向统一 Agent 生产与进化基础设施，覆盖 Runtime、长任务恢复、工具与沙箱、控制面、评测和持续进化。",
+      "evidence": "小红书校园招聘官网，2026-11-08 核验：2027校招 AI Agent Infra 工程师，北京/上海/杭州，研发·大模型 Infra；官方独立职位页仍可检索并进入志愿清单。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "xhs-agent-algorithm-21007",
+      "company": "小红书",
+      "tier": "大厂",
+      "title": "AI Agent 算法工程师",
+      "city": "北京 / 上海",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 90,
+      "postedAt": "",
+      "url": "https://job.xiaohongshu.com/campus/position/21007",
+      "statusUrl": "https://job.xiaohongshu.com/campus/position",
+      "tags": [
+        "Agentic RL",
+        "Post-training",
+        "Memory / Context",
+        "Agent Harness",
+        "上海"
+      ],
+      "reason": "上海可选，覆盖 Agentic 后训练、Memory/Context 优化、DPO/PPO/GRPO 与 Agent Harness，和 Agent/RL 系统经历直接相关。",
+      "evidence": "小红书校园招聘官网，2026-11-10 核验：2027校招 AI Agent 算法工程师，北京/上海，算法·大模型；官方独立职位页仍可检索并进入志愿清单。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "nio-ai-inference-engine-a148170",
+      "company": "蔚来汽车",
+      "tier": "中厂",
+      "title": "AI 推理引擎开发工程师（A148170）",
+      "city": "北京",
+      "type": "2027 校招 · 正式",
+      "mode": "direct",
+      "score": 93,
+      "postedAt": "",
+      "url": "https://nio.jobs.feishu.cn/campus/position/7673027294877337866/detail",
+      "statusUrl": "https://nio.jobs.feishu.cn/campus",
+      "tags": [
+        "推理引擎",
+        "KV Cache",
+        "量化 / 剪枝",
+        "分布式推理",
+        "CUDA / Triton"
+      ],
+      "reason": "2027 届正式校招，直接参与大模型推理引擎、KV Cache、量化剪枝、异构与跨机分布式推理优化。",
+      "evidence": "蔚来校园招聘官网，2026-11-09 核验：职位 ID A148170，北京正式校招，硕士及以上，属于 2027 届校园招聘正式批。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "poizon-ai-middleware-7673442311870679338",
+      "company": "得物 App",
+      "tier": "中厂",
+      "title": "中间件 AI 开发工程师 · Java 方向",
+      "city": "上海",
+      "type": "2027 校招 · 正式",
+      "mode": "direct",
+      "score": 87,
+      "postedAt": "",
+      "url": "https://poizon.jobs.feishu.cn/578078/m/position/detail/7673442311870679338",
+      "statusUrl": "https://poizon.jobs.feishu.cn/578078",
+      "tags": [
+        "Agent Infra",
+        "LLM Gateway",
+        "推理调度",
+        "KV Cache",
+        "上海"
+      ],
+      "reason": "上海 2027 届岗位，覆盖 Agentic Ops、LLM 网关、AI Agent 推理请求调度和中间件基础设施；偏 Java/Golang 工程。",
+      "evidence": "得物 App 官方校园招聘页，2026-11-07 核验：27届校招中间件AI开发工程师（JAVA方向），上海正式岗位，本科及以上；要求了解 KV Cache、Continuous Batching，并覆盖 Agentic Ops、LLM Gateway 与推理调度。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "pdd-ai-infra-2027-kuc9ytacyy",
       "company": "拼多多",
       "tier": "大厂",
       "title": "AI Infra 研发工程师",
       "city": "上海",
+      "type": "2027 校招 · 硕士 / 博士",
+      "mode": "direct",
+      "score": 97,
+      "postedAt": "2026-09-02",
+      "url": "https://careers.pddglobalhr.com/campus/grad/detail?t=KUC9ytacYy",
+      "statusUrl": "https://careers.pddglobalhr.com/campus/grad?t=WT7wJJnbgb",
+      "tags": [
+        "AI Infra",
+        "分布式训练",
+        "推理平台",
+        "MoE",
+        "上海"
+      ],
+      "reason": "上海 2027 届岗位，覆盖大模型训练/推理基础设施、MoE、量化推理、高性能通信与资源调度，和训推系统经历高度匹配。",
+      "evidence": "拼多多校园招聘官网，2026-11-06 核验：AI Infra研发工程师，上海，2027届，2026-09-02 发布；要求 2026.9–2027.8 期间取得硕士或博士学位。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "tarsrobot-agent-infra-7668214572231117106",
+      "company": "它石智航",
+      "tier": "成长公司",
+      "title": "AI Infra 工程师 · Agent 平台",
+      "city": "上海",
+      "type": "2027 校招 · 正式",
+      "mode": "direct",
+      "score": 86,
+      "postedAt": "",
+      "url": "https://tarsrobot.jobs.feishu.cn/021343/m/position/7668214572231117106/detail",
+      "statusUrl": "https://tarsrobot.jobs.feishu.cn/021343",
+      "tags": [
+        "Agent Infra",
+        "任务编排",
+        "模型训练平台",
+        "MLOps",
+        "上海"
+      ],
+      "reason": "上海 2027 届岗位，偏企业级 Agent 平台与执行框架，覆盖机器人数据、模型训练、任务编排和评测基础设施。",
+      "evidence": "它石智航官方招聘页，2026-11-06 核验：2027校招-AI Infra工程师，上海正式岗位，本科及以上；职责覆盖 Agent 平台、工具体系、工作流、评测与可观测性。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "iflytek-training-inference-infra-j13367",
+      "company": "科大讯飞",
+      "tier": "中厂",
+      "title": "AI 研究算法工程师 · 大模型训练/推理 Infra（J13367）",
+      "city": "合肥 / 北京",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 91,
+      "postedAt": "2026-09-14",
+      "url": "https://iflytek.zhiye.com/campus/detail?jobAdId=19067469-fb46-4ca1-8faf-ad1ea85bc30e",
+      "statusUrl": "https://iflytek.zhiye.com/campus/jobs",
+      "tags": [
+        "分布式训练",
+        "Agent RL",
+        "KV Cache",
+        "MoE",
+        "国产算力"
+      ],
+      "reason": "职位同时覆盖万卡分布式训练、Agent RL 异步训推、KV Cache 多级调度、量化推理、MoE 与国产芯片异构适配，方向高度匹配。",
+      "evidence": "科大讯飞校园招聘官网，2026-11-05 核验：J13367，校园招聘，工作地合肥/北京，发布于 2026-09-14；2027 届秋季校园招聘项目仍列出该岗位。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "nio-onboard-llm-system-architect-a44916",
+      "company": "蔚来汽车",
+      "tier": "中厂",
+      "title": "车端大模型与世界模型系统架构工程师（A44916）",
+      "city": "上海",
+      "type": "2027 校招 · 正式",
+      "mode": "direct",
+      "score": 91,
+      "postedAt": "",
+      "url": "https://nio.jobs.feishu.cn/campus/position/7673028161060538687/detail",
+      "statusUrl": "https://nio.jobs.feishu.cn/campus",
+      "tags": [
+        "端侧推理",
+        "KV Cache",
+        "Agent / RL",
+        "世界模型",
+        "上海"
+      ],
+      "reason": "上海 2027 届博士校招，直接研究车端大模型、世界模型、Agent 与 KV Cache 对芯片、内存和系统架构的影响。",
+      "evidence": "蔚来校园招聘官网，2026-11-02 核验：职位 ID A44916，上海正式校招，博士及以上，属于 2027 届校园招聘正式批。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "nio-ai-deployment-performance-a97595",
+      "company": "蔚来汽车",
+      "tier": "中厂",
+      "title": "AI 模型部署与性能优化工程师（A97595）",
+      "city": "深圳 / 上海",
+      "type": "2027 校招 · 正式",
+      "mode": "direct",
+      "score": 89,
+      "postedAt": "",
+      "url": "https://nio.jobs.feishu.cn/campus/position/7687434450226317604/detail",
+      "statusUrl": "https://nio.jobs.feishu.cn/campus",
+      "tags": [
+        "端侧部署",
+        "推理优化",
+        "vLLM / llama.cpp",
+        "量化",
+        "上海"
+      ],
+      "reason": "上海可选，面向 LLM/VLM/VLA 在车载 AI 芯片上的部署、全栈 Profiling、图与内存优化和多模型并发稳定性。",
+      "evidence": "蔚来校园招聘官网，2026-11-02 核验：职位 ID A97595，深圳/上海正式校招，硕士及以上，属于 2027 届校园招聘正式批。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "xiaopeng-ai-chip-compiler-7665632820651477289",
+      "company": "小鹏汽车",
+      "tier": "中厂",
+      "title": "AI 芯片编译器研发工程师",
+      "city": "上海 / 深圳",
+      "type": "2027 校招 · 正式",
+      "mode": "direct",
+      "score": 88,
+      "postedAt": "",
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/m/position/7665632820651477289/detail",
+      "statusUrl": "https://xiaopeng.jobs.feishu.cn/campus",
+      "tags": [
+        "AI 编译器",
+        "LLM / MLLM",
+        "端侧推理",
+        "MLIR / TVM / LLVM",
+        "上海"
+      ],
+      "reason": "上海可选，负责 LLM/MLLM 在自研 AI 芯片上的量化、图优化、并行推理、CodeGen 与编译器后端。",
+      "evidence": "小鹏集团校园招聘官网，2026-11-02 核验：27 届校招正式岗位，工作地上海/深圳，职位详情页可直接打开。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "sensetime-inference-platform-backend-a61267",
+      "company": "商汤科技",
+      "tier": "中厂",
+      "title": "模型推理平台开发工程师 · 后端（A61267）",
+      "city": "北京 / 上海",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 88,
+      "postedAt": "",
+      "url": "https://hr-jobs.sensetime.com/edu/position/7659695826600692009/detail",
+      "statusUrl": "https://hr-jobs.sensetime.com/edu",
+      "tags": [
+        "推理平台",
+        "OpenAPI",
+        "高并发",
+        "Docker / K8s",
+        "上海"
+      ],
+      "reason": "北京/上海 2027 届正式校招，建设大模型推理 OpenAPI 平台、推理引擎接入层及高并发服务。",
+      "evidence": "商汤科技校园招聘官网，2026-11-01 核验：27 届校招正式岗位，职位 ID A61267，工作地北京、上海。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "sensetime-training-systems-a155965",
+      "company": "商汤科技",
+      "tier": "中厂",
+      "title": "大模型训练系统研究员（A155965）",
+      "city": "北京 / 上海",
+      "type": "2027 校招 · 顶尖人才计划",
+      "mode": "direct",
+      "score": 90,
+      "postedAt": "",
+      "url": "https://hr-jobs.sensetime.com/edu/position/7659694567370311986/detail",
+      "statusUrl": "https://hr-jobs.sensetime.com/edu",
+      "tags": [
+        "分布式训练",
+        "Megatron-LM / FSDP",
+        "NCCL",
+        "低精度训练",
+        "上海"
+      ],
+      "reason": "北京/上海顶尖人才校招，覆盖预训练与后训练框架、通信计算优化、任务调度和低精度训练。",
+      "evidence": "商汤科技校园招聘官网，2026-11-01 核验：27 届校招正式岗位，职位 ID A155965，工作地北京、上海。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "sensetime-train-infer-a168105",
+      "company": "商汤科技",
+      "tier": "中厂",
+      "title": "大模型训练推理研发工程师（A168105）",
+      "city": "北京 / 上海",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 91,
+      "postedAt": "",
+      "url": "https://hr-jobs.sensetime.com/edu/position/7659598774713026822/detail",
+      "statusUrl": "https://hr-jobs.sensetime.com/edu",
+      "tags": [
+        "训练 / 推理框架",
+        "vLLM / SGLang",
+        "Megatron",
+        "CUDA 算子",
+        "上海"
+      ],
+      "reason": "北京/上海 2027 届正式校招，职责覆盖大模型训推框架、并行策略、计算通信优化和 CUDA 高性能算子。",
+      "evidence": "商汤科技校园招聘官网，2026-11-01 核验：27 届校招正式岗位，职位 ID A168105，工作地北京、上海。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "baidu-shanghai-aiinfra-j100732",
+      "company": "百度",
+      "tier": "大厂",
+      "title": "AI Infra 工程师（J100732）",
+      "city": "上海",
       "type": "2027 校招",
       "mode": "direct",
       "score": 96,
-      "postedAt": "2026-09-02",
-      "url": "https://careers.pddglobalhr.com/campus/grad/detail?t=KUC9ytacYy",
-      "statusUrl": "https://careers.pddglobalhr.com/campus/",
+      "postedAt": "2026-07-21",
+      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/df1e79e6-b6cc-4300-acf2-2e0d0a5a3eaf",
+      "statusUrl": "https://talent.baidu.com/jobs/list?recruitType=GRADUATE",
       "tags": [
-        "分布式训推",
-        "MoE",
-        "推理加速",
-        "多模态"
+        "训练 / 推理 Infra",
+        "KV Cache",
+        "CUDA / XLA",
+        "异构计算",
+        "上海"
       ],
-      "reason": "岗位覆盖大模型训练与推理基础设施、MoE 优化和多模态；工作地上海。",
-      "evidence": "官网 2027 届 AI Infra 职位详情。"
+      "reason": "上海校招岗位，直接覆盖分布式训练、推理引擎、KV Cache、模型压缩和异构硬件优化，与现有训推系统经历高度匹配。",
+      "evidence": "百度校园招聘官网，2026-10-30 核验：上海 AI Infra 工程师 J100732；官网校招项目面向 2026 年 9 月至 2027 年 8 月毕业生。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "shlab-inference-service-7688273847070640438",
+      "company": "上海人工智能实验室",
+      "tier": "研究院所",
+      "orgType": "研究院所",
+      "title": "推理服务研发工程师 · 系统平台中心",
+      "city": "上海",
+      "type": "2027 校招可投",
+      "mode": "direct",
+      "score": 95,
+      "postedAt": "2026-09-22",
+      "url": "https://www.shlab.org.cn/joinus/detail/7688273847070640438?jobFunction=null&jobType=null&keyword=null&location=null&mode=campus&subject=null",
+      "statusUrl": "https://www.shlab.org.cn/joinus/campus?mode=campus",
+      "tags": [
+        "推理服务",
+        "KV Cache",
+        "PD 分离",
+        "vLLM / SGLang",
+        "上海"
+      ],
+      "reason": "上海正式校招岗位，职责覆盖推理服务底座、调度、KV Cache、PD 分离、云原生部署和全链路性能优化。",
+      "evidence": "上海人工智能实验室官网，2026-10-30 核验：校招正式岗位、工作地上海；官网 FAQ 明确本次校招覆盖 2026、2027、2028 届应届毕业生。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "longsys-ai-storage-firmware-j11580",
+      "company": "江波龙",
+      "tier": "中厂",
+      "title": "AI 存储固件工程师 · 大模型推理（J11580）",
+      "city": "上海",
+      "type": "2027 校招 · 硕博",
+      "mode": "direct",
+      "score": 94,
+      "postedAt": "2026-09-21",
+      "url": "https://longsys.zhiye.com/campus/detail?jobAdId=b05d2fa9-7c6c-40e3-9310-58171b02eba1",
+      "statusUrl": "https://longsys.zhiye.com/campus/jobs",
+      "tags": [
+        "KV Cache Offload",
+        "MoE Expert Offloading",
+        "vLLM / SGLang",
+        "端侧 NPU",
+        "上海"
+      ],
+      "reason": "上海 2027 届硕博岗位，聚焦 KV Cache 在内存与 SSD 间的换入换出、MoE 专家权重卸载及端侧 NPU 推理调优。",
+      "evidence": "江波龙招聘官网，2026-10-30 核验：J11580，2027 届校园招聘全职岗位，工作地上海，发布于 2026-09-21。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "bytedance-commercial-train-infer-7669645528939153717",
@@ -66,7 +1257,7 @@
       ],
       "reason": "覆盖大模型训练与推理、性能优化、流量调度和池化部署，且上海可选，与推理系统和模型网关经历高度匹配。",
       "evidence": "字节跳动校园招聘官网职位页，2026-10-25 核验：2027 届正式岗位，职位 ID A102330A，工作地北京、上海。",
-      "sourceCheckedAt": "2026-10-25"
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "bytedance-aiinfra-7667126080873433397",
@@ -88,7 +1279,7 @@
       ],
       "reason": "职位名称与业务方向直接对应 AI Infra，上海可选；适合突出训推系统、异构算力适配与工程优化经历。",
       "evidence": "字节跳动校园招聘官网职位页，2026-10-25 核验：2027 届正式岗位，职位 ID A250060，工作地北京、上海。",
-      "sourceCheckedAt": "2026-10-25"
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "bytedance-ark-inference-7669717661270608181",
@@ -110,7 +1301,7 @@
       ],
       "reason": "大模型推理系统与模型服务方向直接匹配现有推理加速、KV Cache 和部署经验，且上海可选。",
       "evidence": "字节跳动校园招聘官网职位页，2026-10-25 核验：2027 届正式岗位，职位 ID A78196A，工作地杭州、北京、上海。",
-      "sourceCheckedAt": "2026-10-25"
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "bytedance-ml-scheduling-7669716946866538805",
@@ -133,7 +1324,7 @@
       ],
       "reason": "职责直接覆盖 KV Cache 亲和调度、推理流量调度、模型权重与缓存分发、池化多租户及弹性资源，且上海可选。",
       "evidence": "字节跳动校园招聘官网职位页，2026-10-26 核验：面向 2027 届本科及以上毕业生，工作地杭州、北京、上海。",
-      "sourceCheckedAt": "2026-10-26"
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "bytedance-train-infer-storage-7665707813859543301",
@@ -156,7 +1347,7 @@
       ],
       "reason": "岗位聚焦训练推理一体化存储，明确涉及推理框架、KV Cache 命中率、流量调度与多级缓存，且上海可选。",
       "evidence": "字节跳动校园招聘官网职位页，2026-10-26 核验：面向 2027 届本科及以上毕业生，工作地北京、上海。",
-      "sourceCheckedAt": "2026-10-26"
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "ali-aiinfra-199907640056",
@@ -177,7 +1368,30 @@
         "阿里云"
       ],
       "reason": "方向与模型网关、推理 Infra 实习吻合，且官方职位列表包含上海与阿里云业务。",
-      "evidence": "官网 2027 届职位列表及职位编号；打开后核对业务部门志愿。"
+      "evidence": "官网 2027 届职位列表及职位编号；打开后核对业务部门志愿。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "alibaba-aiinfra-os-199907640013",
+      "company": "阿里巴巴",
+      "tier": "大厂",
+      "title": "AI Infra 操作系统工程师",
+      "city": "北京 / 杭州 / 上海",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 97,
+      "postedAt": "2026-08-06",
+      "url": "https://campus-talent.alibaba.com/campus/position/199907640013",
+      "statusUrl": "https://campus-talent.alibaba.com/",
+      "tags": [
+        "AI Infra",
+        "KV Cache",
+        "操作系统",
+        "上海"
+      ],
+      "reason": "职位直接面向 AI Infra 操作系统与 KV Cache 全栈优化，上海可选，与推理系统和缓存优化经历高度匹配。",
+      "evidence": "阿里巴巴校园招聘官网，2026-10-27 核验：2027 届应届生项目，毕业时间要求 2026-10-31 至 2027-10-30，工作地北京、杭州、上海。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "xhs-platform-2027",
@@ -240,7 +1454,8 @@
         "性能分析"
       ],
       "reason": "涉及训练稳定性、推理引擎适配与时延/吞吐优化；上海，要求 2027 届。",
-      "evidence": "官网职位页列有 2027 届要求和上海、北京。"
+      "evidence": "官网职位页列有 2027 届要求和上海、北京。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "xhs-train-22055",
@@ -260,70 +1475,8 @@
         "显存优化"
       ],
       "reason": "分布式 Dense/MoE 训练、负载均衡与重计算经验可用于训练框架方向。",
-      "evidence": "官网职位页标注 2027 校招与上海。"
-    },
-    {
-      "id": "baidu-inference-j101235",
-      "company": "百度",
-      "tier": "大厂",
-      "title": "AI Infra 推理工程师 · 基座研发",
-      "city": "北京",
-      "type": "校招",
-      "mode": "direct",
-      "score": 85,
-      "postedAt": "2026-07-21",
-      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/7753cdb4-70b0-462b-a634-ee53818c7c9a",
-      "statusUrl": "https://talent.baidu.com/jobs/list?projectType=3&recruitType=GRADUATE",
-      "tags": [
-        "PD 分离",
-        "Cache 池化",
-        "vLLM",
-        "投机解码"
-      ],
-      "reason": "职位要求中的 PD 分离、Cache 传输、vLLM 和投机解码几乎逐项对上；地点北京。",
-      "evidence": "官网校招职位页写明北京及技能要求。"
-    },
-    {
-      "id": "baidu-ai-compute-j101236",
-      "company": "百度",
-      "tier": "大厂",
-      "title": "AI 异构计算工程师",
-      "city": "北京",
-      "type": "校招",
-      "mode": "direct",
-      "score": 82,
-      "postedAt": "2026-07-21",
-      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/f0c02346-05c2-4742-aa52-2a8d50cf0792",
-      "statusUrl": "https://talent.baidu.com/jobs/list?projectType=3&recruitType=GRADUATE",
-      "tags": [
-        "PD 分离",
-        "KV Cache",
-        "投机解码",
-        "RL Infra"
-      ],
-      "reason": "覆盖分布式训练、推理加速和 Agentic RL 工具链；偏算子与 GPU 调优，地点北京。",
-      "evidence": "官网校招职位页。"
-    },
-    {
-      "id": "agibot-embodied-aiinfra-7667405600271157514",
-      "company": "智元机器人",
-      "tier": "成长公司",
-      "title": "具身大模型 AI Infra 工程师",
-      "city": "上海",
-      "type": "校招",
-      "mode": "direct",
-      "score": 85,
-      "postedAt": "",
-      "url": "https://agirobot.jobs.feishu.cn/campusrecruitment/position/7667405600271157514/detail",
-      "statusUrl": "https://agirobot.jobs.feishu.cn/campusrecruitment/",
-      "tags": [
-        "多模态",
-        "RL Infra",
-        "分布式训练",
-        "推理"
-      ],
-      "reason": "多模态与 RL Infra 经历契合，偏具身模型系统，上海。",
-      "evidence": "官网校招职位页。"
+      "evidence": "官网职位页标注 2027 校招与上海。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "xhs-agent-22059",
@@ -343,7 +1496,8 @@
         "推理部署"
       ],
       "reason": "沙箱、Agentic RL 与模型网关经验可用于 Agent 平台；系统方向比纯推理稍远。",
-      "evidence": "官网职位页写明 2027 校招与上海。"
+      "evidence": "官网职位页写明 2027 校招与上海。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "alibaba-agent-infra-199907640058",
@@ -364,27 +1518,8 @@
         "可观测"
       ],
       "reason": "Agentic RL 沙箱和异步 rollout 经历吻合；上海工作地未核实。",
-      "evidence": "官网 2027 届职位详情；打开后核对城市。"
-    },
-    {
-      "id": "baidu-aidu-j99967",
-      "company": "百度",
-      "tier": "大厂",
-      "title": "2027 AIDU · 大模型 Infra 工程师",
-      "city": "北京",
-      "type": "2027 校招",
-      "mode": "direct",
-      "score": 78,
-      "postedAt": "2026-09-24",
-      "url": "https://talent.baidu.com/jobs/detail/GRADUATE/3fbd2b8c-43a6-4fa6-a71c-784bfe2ec4cd",
-      "statusUrl": "https://talent.baidu.com/jobs/list?projectType=3&recruitType=GRADUATE",
-      "tags": [
-        "异构计算",
-        "分布式系统",
-        "通信"
-      ],
-      "reason": "AI Infra 总方向吻合；职责更偏底层异构计算，地点北京。",
-      "evidence": "官网 2027 AIDU 职位页。"
+      "evidence": "官网 2027 届职位详情；打开后核对城市。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "agibot-training-aiinfra-7661980284548712755",
@@ -405,7 +1540,8 @@
         "分布式"
       ],
       "reason": "MoE 训练中负载均衡、重计算和 loss spike 处理能作为核心案例。",
-      "evidence": "官网校招职位页。"
+      "evidence": "官网校招职位页。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "xhs-compute-22058",
@@ -425,14 +1561,15 @@
         "LLMOps"
       ],
       "reason": "AI Infra 平台方向可投，集群调度经历在现有简历中相对少。",
-      "evidence": "官网职位页写明 2027 校招与上海。"
+      "evidence": "官网职位页写明 2027 校招与上海。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "xiaomi-aiinfra-7671295378604607754",
       "company": "小米",
       "tier": "大厂",
       "title": "AI Infra 工程师",
-      "city": "以官网为准",
+      "city": "北京 / 上海",
       "type": "2027 校招",
       "mode": "direct",
       "score": 74,
@@ -444,8 +1581,55 @@
         "异构计算",
         "推理引擎"
       ],
-      "reason": "端侧推理与模型部署经验相关；具体工作城市需要在官网核对。",
-      "evidence": "小米 2027 届官网职位页。"
+      "reason": "端侧推理与模型部署经验相关，职责覆盖端侧异构计算框架、推理引擎、量化和压缩，且上海可选。",
+      "evidence": "小米校园招聘官网，2026-10-27 核验：2027 届校招正式岗位，工作地北京、上海。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "xiaomi-ai-software-7670893035119249690",
+      "company": "小米",
+      "tier": "大厂",
+      "title": "AI 软件工程师",
+      "city": "成都 / 北京 / 西安 / 上海",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 88,
+      "postedAt": "",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670893035119249690/detail",
+      "statusUrl": "https://xiaomi.jobs.f.mioffice.cn/campus",
+      "tags": [
+        "端侧推理",
+        "AI 编译器",
+        "高性能算子",
+        "异构计算",
+        "上海"
+      ],
+      "reason": "岗位覆盖 AI 推理框架、量化、图优化、图编译器和高性能算子，上海可选，适合端侧推理与系统优化经历。",
+      "evidence": "小米校园招聘官网，2026-10-27 核验：2027 届校招正式岗位，工作地成都、北京、西安、上海。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "xiaomi-agent-multimodal-7671129633626540331",
+      "company": "小米",
+      "tier": "大厂",
+      "title": "AI Agent 多模态算法工程师",
+      "city": "上海",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 84,
+      "postedAt": "",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129633626540331/detail",
+      "statusUrl": "https://xiaomi.jobs.f.mioffice.cn/campus",
+      "tags": [
+        "Agent",
+        "多模态",
+        "后训练",
+        "vLLM",
+        "上海"
+      ],
+      "reason": "上海 2027 校招岗位，覆盖 Agent 工作流、多模态模型训练与高效推理，适合 Agent、RL 后训练和推理服务经验。",
+      "evidence": "小米校园招聘官网，2026-10-27 核验：上海、校招正式岗位、2027 届校园招聘计划。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "bilibili-aiinfra-29914",
@@ -467,7 +1651,29 @@
         "上海"
       ],
       "reason": "上海全职校招，覆盖数据、训练、推理、评测平台及模型 Serving，和推理部署与 Infra 经历高度匹配。",
-      "evidence": "哔哩哔哩招聘官网职位页，2026-10-24 核验仍可访问；标注 2027 届、上海、全职，发布于 2026-08-11。"
+      "evidence": "哔哩哔哩招聘官网职位页，2026-10-24 核验仍可访问；标注 2027 届、上海、全职，发布于 2026-08-11。",
+      "sourceCheckedAt": "2026-11-10"
+    },
+    {
+      "id": "bilibili-ai-native-infra-29681",
+      "company": "哔哩哔哩",
+      "tier": "中厂",
+      "title": "AI Native 基础架构工程师【2027届】",
+      "city": "上海",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 89,
+      "postedAt": "2026-08-27",
+      "url": "https://jobs.bilibili.com/campus/positions/29681",
+      "statusUrl": "https://jobs.bilibili.com/campus/positions?type=3",
+      "tags": [
+        "AI Native",
+        "基础架构",
+        "上海"
+      ],
+      "reason": "职位名称直接对应 AI Native 基础架构，上海全职，面向 2027 届，适合作为系统与平台方向重点岗位。",
+      "evidence": "哔哩哔哩招聘官网，2026-10-27 核验：上海全职技术类岗位，仅限 2026-09 至 2027-08 毕业生。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "bilibili-bup-aiinfra-28876",
@@ -489,7 +1695,8 @@
         "推理优化"
       ],
       "reason": "上海校招，兼顾分布式训练底座与主流大模型推理框架优化，和现有训推系统经历高度匹配。",
-      "evidence": "哔哩哔哩招聘官网职位页，2026-10-24 核验仍可访问；标注校招、上海、全职，面向 2027 届。"
+      "evidence": "哔哩哔哩招聘官网职位页，2026-10-24 核验仍可访问；标注校招、上海、全职，面向 2027 届。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "bilibili-llm-intern-29836",
@@ -509,7 +1716,8 @@
         "多模态"
       ],
       "reason": "技术相关但属于实习岗；适合作为 2027 全职补充选择。",
-      "evidence": "官网职位页写明上海和 2027 届及以后在校生。"
+      "evidence": "官网职位页写明上海和 2027 届及以后在校生。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "lixiang-plus-inference-2027",
@@ -573,48 +1781,27 @@
       "evidence": "校招岗位描述可检索，官网 Join 页面为投递入口；单个职位链接尚未核验。"
     },
     {
-      "id": "mthreads-inference-j10995",
+      "id": "mthreads-ai-workload-j11005",
       "company": "摩尔线程",
       "tier": "中厂",
-      "title": "大模型推理优化工程师（J10995）",
-      "city": "以官网为准",
+      "title": "GPU 架构工程师 · AI Workload 分析（J11005）",
+      "city": "北京 / 上海",
       "type": "2027 校招",
       "mode": "direct",
-      "score": 89,
+      "score": 92,
       "postedAt": "2026-08-10",
-      "url": "https://mthreads.zhiye.com/campus/detail?jobAdId=e9c2216b-79c0-4c33-8687-147ad255e479",
+      "url": "https://mthreads.zhiye.com/campus/detail?jobAdId=f85c1036-b1fd-4e4d-a538-8dbebbbe418d",
       "statusUrl": "https://mthreads.zhiye.com/campus/jobs",
       "tags": [
-        "国产 GPU",
-        "大模型推理",
-        "高并发",
-        "VLM",
-        "性能调优"
+        "KV Cache",
+        "投机解码",
+        "MoE",
+        "性能建模",
+        "上海"
       ],
-      "reason": "自研 GPU 上的大模型适配、推理性能与稳定性优化，贴近你的 vLLM 和推理加速经历；工作城市需官网核对。",
-      "evidence": "摩尔线程 2027 届校招官网职位 J10995，2026-08-10 发布。"
-    },
-    {
-      "id": "mthreads-edge-inference-j10989",
-      "company": "摩尔线程",
-      "tier": "中厂",
-      "title": "AI 应用推理引擎研发工程师（J10989）",
-      "city": "以官网为准",
-      "type": "2027 校招",
-      "mode": "direct",
-      "score": 84,
-      "postedAt": "2026-08-10",
-      "url": "https://mthreads.zhiye.com/campus/detail?jobAdId=7d16e248-a77d-4f78-b87b-4ff2252c9294",
-      "statusUrl": "https://mthreads.zhiye.com/campus/jobs",
-      "tags": [
-        "端侧推理",
-        "vLLM",
-        "llama.cpp",
-        "量化",
-        "引擎优化"
-      ],
-      "reason": "端侧大模型推理框架性能优化，与端侧推理和模型部署经验相符；工作城市需官网核对。",
-      "evidence": "摩尔线程 2027 届校招官网职位 J10989，2026-08-10 发布。"
+      "reason": "岗位面向 LLM 训推 workload 建模，明确覆盖 KV Cache footprint、MoE、投机解码与系统瓶颈分析，上海可选。",
+      "evidence": "摩尔线程 2027 届校园招聘官网，2026-10-28 核验：J11005，全职，应届毕业，工作地北京、上海，发布于 2026-08-10。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "mthreads-cluster-j10990",
@@ -636,7 +1823,8 @@
         "分布式"
       ],
       "reason": "岗位涵盖 GPU 集群和高性能推理系统；你有推理系统背景，集群调度部分需要补充案例。",
-      "evidence": "摩尔线程官网校招职位 J10990，具体城市在职位页核对。"
+      "evidence": "摩尔线程官网校招职位 J10990，具体城市在职位页核对。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "mthreads-framework-j10982",
@@ -657,7 +1845,8 @@
         "国产 GPU"
       ],
       "reason": "主流框架与 GPU 软件栈对接，和 Dense/MoE 训练以及推理部署经历相关。",
-      "evidence": "摩尔线程官网校招职位 J10982，具体城市在职位页核对。"
+      "evidence": "摩尔线程官网校招职位 J10982，具体城市在职位页核对。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "chinatelecom-agent-380bcc4538ec6758",
@@ -668,7 +1857,7 @@
       "type": "2027 校招 · 硕士",
       "mode": "direct",
       "score": 72,
-      "postedAt": "2026-10-14",
+      "postedAt": "2026-10-26",
       "url": "https://job.chinatelecom.com.cn/wt/TELE/web/index/webPosition210!getOnePosition?brandCode=1&columnId=1&importPost=0&positionType=0%2F1227%2F109100%2F109203%2F109226&postIdEnc=380bcc4538ec6758&recruitType=1",
       "statusUrl": "https://job.chinatelecom.com.cn/wt/TELE/web/index",
       "tags": [
@@ -678,7 +1867,8 @@
         "自动评测"
       ],
       "reason": "Agent RL、工具调用和自动评测经历可用；偏算法研发，地点成都。",
-      "evidence": "中国电信招聘官网职位详情写明 2027 届硕士、成都、2026-10-14 发布。"
+      "evidence": "中国电信招聘官网职位详情，2026-10-27 核验：2027 届硕士、成都，页面当前显示 2026-10-26 发布。",
+      "sourceCheckedAt": "2026-11-10"
     },
     {
       "id": "yangtzelabs-ai-algorithm-151234513-2027",
@@ -703,6 +1893,28 @@
       "reason": "岗位用LLM、多模态和AI Agent构建半导体研发交互与决策系统，与简历的Agent及多模态经验相关；硕士及以上、博士优先，偏应用研发，未写明推理引擎优化。",
       "evidence": "官方2027校招公开列表API核验：JobAdId 151234513，职位名含2027届校招，工作地湖北省·武汉市，要求硕士及以上。此链接为校招项目入口，进入后查找AI算法工程师，未冒充职位直达。",
       "sourceCheckedAt": "2026-10-24"
+    },
+    {
+      "id": "pdd-aiinfra-2027",
+      "company": "拼多多",
+      "tier": "大厂",
+      "title": "AI Infra 研发工程师",
+      "city": "上海",
+      "type": "2027 校招",
+      "mode": "direct",
+      "score": 96,
+      "postedAt": "2026-09-02",
+      "url": "https://careers.pddglobalhr.com/campus/grad/detail?t=KUC9ytacYy",
+      "statusUrl": "https://careers.pddglobalhr.com/campus/",
+      "tags": [
+        "分布式训推",
+        "MoE",
+        "推理加速",
+        "多模态"
+      ],
+      "reason": "岗位覆盖大模型训练与推理基础设施、MoE 优化和多模态；工作地上海。",
+      "evidence": "官网 2027 届 AI Infra 职位详情。",
+      "archived": true
     }
   ],
   "radar": [
@@ -770,6 +1982,28 @@
       "note": "2027 届校招入口",
       "category": "互联网与AI",
       "score": 96,
+      "entryType": "招聘站"
+    },
+    {
+      "company": "得物 App",
+      "tier": "中厂",
+      "city": "上海",
+      "focus": "AI 中间件、Agentic Ops、LLM Gateway",
+      "url": "https://poizon.jobs.feishu.cn/578078",
+      "note": "官方校园招聘入口；具体职位与校招资格逐岗核对",
+      "category": "互联网与AI",
+      "score": 87,
+      "entryType": "招聘站"
+    },
+    {
+      "company": "它石智航",
+      "tier": "成长公司",
+      "city": "上海",
+      "focus": "具身智能、Agent Infra、机器人训练平台",
+      "url": "https://tarsrobot.jobs.feishu.cn/021343",
+      "note": "官方招聘入口；具体职位与校招资格逐岗核对",
+      "category": "机器人与智能驾驶",
+      "score": 86,
       "entryType": "招聘站"
     },
     {
@@ -3312,5 +4546,7 @@
       "entryType": "招聘站"
     }
   ],
-  "radarExpandedAt": "2026-10-24"
+  "radarExpandedAt": "2026-10-24",
+  "latestBatch": "2026-11-27",
+  "updatedAt": "2026-11-27T17:05:44+08:00"
 }

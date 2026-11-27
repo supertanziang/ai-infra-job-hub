@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f5f0">
-  <meta name="description" content="按 2027 届 AI Infra 简历匹配的官网岗位、公司雷达和投递进度。">
-  <title>AI Infra 投递台 · 2027 校招</title>
+  <meta name="description" content="推理 Infra 实习与 2027 校招岗位，覆盖推理引擎、投机解码、KV Cache、MoE 和 RL Infra，支持官网直达与投递进度记录。">
+  <title>AI Infra 投递台 · 实习与校招</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -27,9 +27,9 @@
     <main id="top">
       <section class="hero" aria-labelledby="heroTitle">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> 2027 校招 · AI INFRA</div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> 实习 + 2027 校招 · INFERENCE INFRA</div>
           <h1 id="heroTitle">把合适的岗位，<br><em>放在最前面。</em></h1>
-          <p>基于你的推理加速、投机解码、KV Cache、RL Infra 和多模态经历筛选。按城市偏好排列，再看简历匹配度。</p>
+          <p>聚焦推理引擎、投机解码、KV Cache、MoE 与 RL Infra。实习和校招一起找，申请要求与核验日期一起看。</p>
           <div class="hero-actions">
             <button class="primary-button" type="button" data-go="jobs">浏览岗位与公司 <span aria-hidden="true">↗</span></button>
             <button class="ghost-button" type="button" data-go="progress">查看投递进度 <span aria-hidden="true">→</span></button>
@@ -37,7 +37,7 @@
         </div>
         <div class="hero-side" aria-label="投递台概览">
           <div class="hero-side-head"><span>YOUR SEARCH SPACE</span><span class="spark">✦</span></div>
-          <div class="hero-stat"><strong id="jobCount">—</strong><span>已核验岗位与入口</span></div>
+          <div class="hero-stat"><strong id="jobCount">—</strong><span>岗位与招聘项目</span></div>
           <div class="hero-rule"></div>
           <div class="hero-mini"><span>优先工作地</span><strong>上海</strong></div>
           <div class="hero-mini"><span>毕业时间</span><strong>2027.06</strong></div>
@@ -71,8 +71,10 @@
         </div>
         <div class="filters" aria-label="岗位筛选">
           <button class="city-toggle" id="cityToggle" type="button" aria-expanded="false" aria-controls="cityFilters"><span id="cityToggleLabel">筛选城市</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+          <label class="opportunity-filter">机会 <select id="recruitmentSelect" aria-label="招聘类型"><option value="all">实习 + 校招</option><option value="intern">只看实习</option><option value="campus">只看校招</option></select></label>
+          <button class="chip" id="latestOnlyBtn" type="button" aria-pressed="false">本次更新</button>
           <div class="filter-group" id="modeFilters">
-            <button class="chip active" type="button" data-mode="all">全部类型</button>
+            <button class="chip active" type="button" data-mode="all">全部入口</button>
             <button class="chip" type="button" data-mode="direct">职位直达</button>
             <button class="chip" type="button" data-mode="portal">招聘入口</button>
           </div>
@@ -94,6 +96,7 @@
             <button class="chip" type="button" data-city="西安" aria-pressed="false">西安</button>
           </div>
         </div>
+        <p class="update-summary" id="updateSummary" aria-live="polite"></p>
         <nav class="pagination" data-pagination="jobs" aria-label="匹配岗位顶部分页"></nav>
         <div id="jobList" class="job-grid" aria-live="polite"></div>
         <div id="emptyJobs" class="empty-state" hidden>没有符合筛选条件的岗位。试试调整城市或关键词。</div>
@@ -151,7 +154,7 @@
         <div id="profileUnlocked" class="profile-box" hidden><div class="profile-head"><div><div class="section-kicker">PRIVATE VAULT</div><h4>我的申请资料</h4></div><button id="lockProfileBtn" class="outline-button" type="button">锁定</button></div><div class="profile-fields"><label>姓名<input id="profileName" type="text" autocomplete="name" placeholder="你的姓名"></label><label>手机号<input id="profilePhone" type="tel" autocomplete="tel" placeholder="常用联系电话"></label><label>邮箱<input id="profileEmail" type="email" autocomplete="email" placeholder="常用邮箱"></label><label>学校 / 学位<input id="profileSchool" type="text" placeholder="例如：某大学 · 硕士"></label><label>毕业年月<input id="profileGraduation" type="month" value="2027-06"></label><label>意向城市<input id="profileCity" type="text" placeholder="例如：上海、北京"></label></div><label class="profile-file-label">简历文件（PDF / DOC / DOCX，最大 8 MB）<input id="profileResumeInput" type="file" accept=".pdf,.doc,.docx,application/pdf"></label><p id="profileResumeInfo" class="profile-file-info">尚未保存简历文件</p><div class="profile-actions"><button id="saveProfileBtn" class="primary-button small" type="button">加密保存</button><button id="downloadResumeBtn" class="outline-button" type="button" hidden>下载简历</button><button id="exportVaultBtn" class="outline-button" type="button">导出加密备份</button></div><p class="profile-note">保险箱只在这个浏览器内保存。换设备时先导出加密备份，再在新设备导入；请记住密码，丢失后无法解密。</p></div>
       </section>
 
-      <footer class="footer"><span>AI INFRA / APPLICATION DESK</span><span>岗位核验 <time id="footerCheckedAt">—</time> · 招聘信息可能随时变化</span></footer>
+      <footer class="footer"><span>AI INFRA / APPLICATION DESK</span><span>数据更新 <time id="footerCheckedAt">—</time> · 各岗位核验日期见卡片</span></footer>
     </main>
   </div>
 

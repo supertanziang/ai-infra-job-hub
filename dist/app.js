@@ -9,7 +9,7 @@
   const CITY_PRIORITY = ['上海', '北京', '杭州', '深圳', '苏州', '武汉', '西安'];
   const PAGE_SIZE = 20;
   const COMPANY_ALIASES = new Map([['阿里巴巴/阿里云', '阿里巴巴'], ['阿里云', '阿里巴巴'], ['美团longcat', '美团'], ['字节跳动seed', '字节跳动']]);
-  const state = { data: null, tab: 'jobs', city: 'all', mode: 'all', apply: 'all', progressFilter: 'all', sort: 'city', query: '', radarQuery: '', radarCategory: 'all', radarCity: 'all', pages: { jobs: 1, radar: 1, progress: 1 }, expanded: { jobs: new Set(), progress: new Set() }, currentJobId: null, records: loadRecords(), profilePassword: null, profile: null };
+  const state = { data: null, tab: 'jobs', city: 'all', mode: 'all', recruitment: 'all', latestOnly: false, apply: 'all', progressFilter: 'all', sort: 'city', query: '', radarQuery: '', radarCategory: 'all', radarCity: 'all', pages: { jobs: 1, radar: 1, progress: 1 }, expanded: { jobs: new Set(), progress: new Set() }, currentJobId: null, records: loadRecords(), profilePassword: null, profile: null };
   const $ = selector => document.querySelector(selector);
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const safeUrl = value => { try { const url = new URL(value); return url.protocol === 'https:' ? url.href : '#'; } catch { return '#'; } };
@@ -35,8 +35,9 @@
   }
   function catalogJobs() {
     if (!state.data) return [];
-    const companies = new Set(state.data.jobs.map(job => companyIdentity(job.company).key));
-    return [...state.data.jobs, ...state.data.radar.filter(item => !companies.has(companyIdentity(item.company).key)).map(radarJob)];
+    const listed = state.data.jobs.filter(job => !job.archived);
+    const companies = new Set(listed.map(job => companyIdentity(job.company).key));
+    return [...listed, ...state.data.radar.filter(item => !companies.has(companyIdentity(item.company).key)).map(radarJob)];
   }
   function jobById(id) { return state.jobIndex?.get(id); }
   function recordJob(id, record = state.records[id]) { return jobById(id) || record?.jobSnapshot; }
@@ -114,17 +115,22 @@
   }
 
   function renderSummary() {
-    const { jobs, radar, checkedAt } = state.data;
-    const checked = new Date(checkedAt);
+    const { radar, checkedAt, updatedAt } = state.data;
+    const jobs = state.data.jobs.filter(job => !job.archived);
+    const checked = new Date(updatedAt || checkedAt);
     const stale = Number.isFinite(checked.getTime()) && Date.now() - checked.getTime() > 36 * 60 * 60 * 1000;
     const dateText = Number.isFinite(checked.getTime()) ? dates.format(checked) : '日期待核验';
-    $('#checkedAtHeader').textContent = `最近核验 ${dateText}${stale ? ' · 待更新' : ''}`;
+    $('#checkedAtHeader').textContent = `数据更新 ${dateText}${stale ? ' · 待更新' : ''}`;
     $('#footerCheckedAt').textContent = dateText;
     $('#jobCount').textContent = jobs.length;
     $('#directCount').textContent = jobs.filter(job => job.mode === 'direct').length;
     $('#companyCount').textContent = groupCompanies(catalogJobs()).length;
     $('#tabJobCount').textContent = groupCompanies(catalogJobs()).length;
     $('#tabRadarCount').textContent = groupCompanies(radar).length;
+    const batch = jobs.filter(job => job.checkedBatch && job.checkedBatch === state.data.latestBatch);
+    const interns = batch.filter(job => recruitmentKind(job) === 'intern').length;
+    const campus = batch.filter(job => recruitmentKind(job) === 'campus').length;
+    $('#updateSummary').textContent = batch.length ? `本次整理 ${batch.length} 个岗位：实习 ${interns} 个 · 校招 ${campus} 个。各岗位标明核验依据，开放状态以官网为准。` : '';
     updateRecordMetrics();
   }
   function updateRecordMetrics() {
@@ -146,15 +152,23 @@
     const rank = CITY_PRIORITY.findIndex(city => String(job.city || '').includes(city) || (job.regions || []).includes(city));
     return rank === -1 ? CITY_PRIORITY.length : rank;
   }
+  function recruitmentKind(job) {
+    if (job.recruitment) return job.recruitment;
+    if (/实习|intern/i.test(job.type || '')) return 'intern';
+    if (/校招|应届/.test(job.type || '')) return 'campus';
+    return 'unknown';
+  }
   function getFilteredJobs() {
     const query = state.query.trim().toLowerCase();
     return catalogJobs().filter(job => {
+      if (state.recruitment !== 'all' && recruitmentKind(job) !== state.recruitment) return false;
+      if (state.latestOnly && (!job.checkedBatch || job.checkedBatch !== state.data.latestBatch)) return false;
       if (state.city !== 'all' && !String(job.city || '').includes(state.city) && !(job.regions || []).includes(state.city)) return false;
       if (state.mode === 'direct' && job.mode !== 'direct') return false;
       if (state.mode === 'portal' && job.mode === 'direct') return false;
       if (state.apply === 'applied' && !companyHasApplied(job.company)) return false;
       if (state.apply === 'unapplied' && companyHasApplied(job.company)) return false;
-      const haystack = [job.company, job.title, job.city, job.reason, ...(job.tags || []), ...(job.regions || [])].join(' ').toLowerCase();
+      const haystack = [job.company, job.title, job.city, job.type, job.reason, job.eligibility, ...(job.tags || []), ...(job.regions || [])].join(' ').toLowerCase();
       return !query || haystack.includes(query);
     }).sort((a, b) => {
       if (state.sort === 'city' && state.city === 'all') return cityRank(a) - cityRank(b) || b.score - a.score || (TIER_ORDER[a.tier] ?? 9) - (TIER_ORDER[b.tier] ?? 9);
@@ -167,13 +181,27 @@
     const record = state.records[job.id];
     const isDirect = job.mode === 'direct';
     const isRadar = job.mode === 'radar';
-    const sourceText = isRadar ? '公司入口 · 岗位待筛选' : job.postedAt ? `官网发布 ${escapeHtml(job.postedAt)}` : '已核验官网来源';
+    const sourceDate = (job.sourceCheckedAt || state.data.checkedAt || '').slice(0, 10);
+    const sourceLabels = {
+      page: '官网详情已核对',
+      'official-index': '官网索引 · 开放待确认',
+      'university-post': '高校就业网 · 开放待确认',
+      unavailable: '链接待复核',
+    };
+    const sourceLabel = sourceLabels[job.verification] || '历史收录 · 待复核';
+    const sourceText = isRadar ? '公司入口 · 岗位待筛选' : `${sourceLabel}${sourceDate ? ` · ${sourceDate}` : ''}`;
+    const entryLabel = isDirect ? '职位直达' : '招聘入口';
+    let linkLabel = '打开招聘入口';
+    if (isDirect) linkLabel = '查看官网职位';
+    if (isRadar && job.entryType !== '招聘站') linkLabel = '访问官方网站';
+    if (job.verification === 'university-post') linkLabel = '查看招聘公告';
     return `<section class="company-job${primary ? ' primary-job' : ''}" id="${escapeHtml(job.id)}" data-job-id="${escapeHtml(job.id)}">
       <div class="role-title"><h4>${escapeHtml(job.title)}</h4>${primary ? '' : `<span class="role-score">匹配 ${escapeHtml(job.score)}</span>`}</div>
-      <div class="job-meta"><span>${escapeHtml(job.city)}</span><span class="meta-dot">·</span><span>${escapeHtml(job.type)}</span><span class="meta-dot">·</span><span class="${isDirect ? 'direct' : 'portal'}">${isDirect ? '职位直达' : isRadar ? '招聘入口' : '项目入口'}</span></div>
+      <div class="job-meta"><span>${escapeHtml(job.city)}</span><span class="meta-dot">·</span><span>${escapeHtml(job.type)}</span><span class="meta-dot">·</span><span class="${isDirect ? 'direct' : 'portal'}">${entryLabel}</span></div>
       <p class="job-reason">${escapeHtml(job.reason)}</p>
+      ${job.eligibility ? `<p class="job-eligibility"><strong>申请要求</strong>${escapeHtml(job.eligibility)}</p>` : ''}
       <div class="tags">${(job.tags || []).slice(0, 5).map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join('')}</div>
-      <div class="job-bottom"><span class="job-source" title="${escapeHtml(job.evidence)}">${sourceText}</span><div class="job-actions"><button class="record-button ${record?.status && record.status !== '未开始' ? 'has-state' : ''}" type="button" data-record="${escapeHtml(job.id)}">${record?.status && record.status !== '未开始' ? escapeHtml(record.status) : '记录进度'}</button><a class="link-button" href="${safeUrl(job.url)}" target="_blank" rel="noopener noreferrer" data-openjob="${escapeHtml(job.id)}">${isDirect ? '去官网投递' : isRadar ? (job.entryType === '招聘站' ? '进入招聘站' : '访问官方网站') : '打开招聘项目'} <span aria-hidden="true">↗</span></a></div></div>
+      <div class="job-bottom"><span class="job-source" title="${escapeHtml(job.evidence)}">${escapeHtml(sourceText)}</span><div class="job-actions"><button class="record-button ${record?.status && record.status !== '未开始' ? 'has-state' : ''}" type="button" data-record="${escapeHtml(job.id)}">${record?.status && record.status !== '未开始' ? escapeHtml(record.status) : '记录进度'}</button><a class="link-button" href="${safeUrl(job.url)}" target="_blank" rel="noopener noreferrer" data-openjob="${escapeHtml(job.id)}">${linkLabel}</a></div></div>
     </section>`;
   }
   function jobCard(group) {
@@ -191,11 +219,14 @@
     const groups = groupCompanies(list);
     const verified = list.filter(job => job.mode !== 'radar').length;
     const entries = list.length - verified;
-    $('#jobList').innerHTML = paginate('jobs', groups, `${verified} 个已核验岗位 / 项目${entries ? ` · ${entries} 个公司入口` : ''}`).map(jobCard).join('');
+    $('#jobList').innerHTML = paginate('jobs', groups, `${verified} 个岗位 / 项目${entries ? ` · ${entries} 个公司入口` : ''}`).map(jobCard).join('');
     $('#emptyJobs').hidden = list.length > 0;
     const cityHasJobs = state.city === 'all' || catalogJobs().some(job => String(job.city || '').includes(state.city) || (job.regions || []).includes(state.city));
     $('#emptyJobs').textContent = cityHasJobs ? '没有符合筛选条件的岗位或单位。试试调整城市或关键词。' : `暂未收录${state.city}的相关岗位或单位，试试其他城市或全部城市。`;
     $('#sortSelect').value = state.sort;
+    $('#recruitmentSelect').value = state.recruitment;
+    $('#latestOnlyBtn').classList.toggle('active', state.latestOnly);
+    $('#latestOnlyBtn').setAttribute('aria-pressed', String(state.latestOnly));
     $('#cityToggleLabel').textContent = state.city === 'all' ? '筛选城市' : `城市：${state.city}`;
     document.querySelectorAll('[data-city]').forEach(button => { const active = button.dataset.city === state.city; button.classList.toggle('active', active); button.setAttribute('aria-pressed', String(active)); });
     document.querySelectorAll('[data-mode]').forEach(button => button.classList.toggle('active', button.dataset.mode === state.mode));
@@ -616,6 +647,8 @@
   $('#searchInput').addEventListener('input', event => { state.query = event.target.value; state.pages.jobs = 1; if (state.data) renderJobs(); });
   $('#radarSearch').addEventListener('input', event => { state.radarQuery = event.target.value; state.pages.radar = 1; if (state.data) renderRadar(); });
   $('#sortSelect').addEventListener('change', event => { state.sort = event.target.value; state.pages.jobs = 1; if (state.data) renderJobs(); });
+  $('#recruitmentSelect').addEventListener('change', event => { state.recruitment = event.target.value; state.pages.jobs = 1; if (state.data) renderJobs(); });
+  $('#latestOnlyBtn').addEventListener('click', () => { state.latestOnly = !state.latestOnly; state.pages.jobs = 1; if (state.data) renderJobs(); });
   $('#reloadBtn').addEventListener('click', () => { fetchJobs().then(ok => { if (ok) toast('已加载最新本站数据'); }); });
   $('#recordForm').addEventListener('submit', saveRecord);
   $('#closeDialog').addEventListener('click', () => $('#recordDialog').close());
