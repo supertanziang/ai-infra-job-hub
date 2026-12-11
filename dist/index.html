@@ -27,21 +27,19 @@
     <main id="top">
       <section class="hero" aria-labelledby="heroTitle">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> 实习 + 2027 校招 · INFERENCE INFRA</div>
-          <h1 id="heroTitle">把合适的岗位，<br><em>放在最前面。</em></h1>
-          <p>聚焦推理引擎、投机解码、KV Cache、MoE 与 RL Infra。实习和校招一起找，申请要求与核验日期一起看。</p>
+          <div class="eyebrow"><span class="eyebrow-line"></span> 2027 秋招 / 补录 · 日常实习</div>
+          <h1 id="heroTitle">大模型推理 Infra<br><em>岗位精选</em></h1>
+          <p>按技术匹配度排列。重点看推理引擎、投机解码、KV Cache 路由、分布式推理和 MoE。</p>
           <div class="hero-actions">
             <button class="primary-button" type="button" data-go="jobs">浏览岗位与公司 <span aria-hidden="true">↗</span></button>
             <button class="ghost-button" type="button" data-go="progress">查看投递进度 <span aria-hidden="true">→</span></button>
           </div>
         </div>
         <div class="hero-side" aria-label="投递台概览">
-          <div class="hero-side-head"><span>YOUR SEARCH SPACE</span><span class="spark">✦</span></div>
-          <div class="hero-stat"><strong id="jobCount">—</strong><span>岗位与招聘项目</span></div>
+          <div class="hero-side-head"><span>本轮岗位核验</span></div>
+          <div class="hero-stat"><strong id="jobCount">—</strong><span>已复核岗位 / 线索</span></div>
           <div class="hero-rule"></div>
-          <div class="hero-mini"><span>优先工作地</span><strong>上海</strong></div>
-          <div class="hero-mini"><span>毕业时间</span><strong>2027.06</strong></div>
-          <div class="hero-mini"><span>首要方向</span><strong>推理系统</strong></div>
+          <div class="hero-mini"><span>排序</span><strong>匹配度优先</strong></div>
         </div>
       </section>
 
@@ -71,10 +69,11 @@
         </div>
         <div class="filters" aria-label="岗位筛选">
           <button class="city-toggle" id="cityToggle" type="button" aria-expanded="false" aria-controls="cityFilters"><span id="cityToggleLabel">筛选城市</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
-          <label class="opportunity-filter">机会 <select id="recruitmentSelect" aria-label="招聘类型"><option value="all">实习 + 校招</option><option value="intern">只看实习</option><option value="campus">只看校招</option></select></label>
-          <button class="chip" id="latestOnlyBtn" type="button" aria-pressed="false">本次更新</button>
+          <label class="opportunity-filter">机会 <select id="recruitmentSelect" aria-label="招聘类型"><option value="all">实习 + 秋招校招</option><option value="intern">只看实习</option><option value="campus">只看秋招校招</option></select></label>
+          <button class="chip active" id="latestOnlyBtn" type="button" aria-pressed="true" title="关闭后可查看历史岗位和公司入口">本轮清单</button>
           <div class="filter-group" id="modeFilters">
             <button class="chip active" type="button" data-mode="all">全部入口</button>
+            <button class="chip" type="button" data-mode="open">有申请入口</button>
             <button class="chip" type="button" data-mode="direct">职位直达</button>
             <button class="chip" type="button" data-mode="portal">招聘入口</button>
           </div>
@@ -84,7 +83,7 @@
             <button class="chip" type="button" data-apply="unapplied">未投递</button>
             <button class="chip" type="button" data-apply="applied">已投递</button>
           </div>
-          <label class="sort-label">排序 <select id="sortSelect" aria-label="岗位排序"><option value="city">城市优先</option><option value="match">匹配度优先</option><option value="tier">大厂优先</option><option value="new">发布较新</option></select></label>
+          <label class="sort-label">排序 <select id="sortSelect" aria-label="岗位排序"><option value="match">匹配度优先</option><option value="city">城市优先</option><option value="tier">大厂优先</option><option value="new">发布较新</option></select></label>
           <div class="filter-group" id="cityFilters" role="group" aria-label="工作城市" hidden>
             <button class="chip active" type="button" data-city="all" aria-pressed="true">全部城市</button>
             <button class="chip" type="button" data-city="上海" aria-pressed="false">上海</button>
